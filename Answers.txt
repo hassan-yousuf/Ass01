@@ -1,0 +1,28 @@
+void main() {
+
+  //Q1
+  String name = 'Hassan';
+  int age = 17;
+  var academicClass = 'First Year(11)';
+  double percentage = 70.88;
+  String previousResult = 'Pass';
+  
+  print('Answer#01\nName: $name\nAge: $age\nClass: $academicClass\nPercentage: $percentage\nPrevious Result: $previousResult');
+  
+  //Q2
+  int add = 20 + 40;
+  print('Answer#02\nAdd: $add');
+  
+  //Q3
+  num divide = 60 / 20;
+  print('Answer#03\nDivide: $divide');
+  
+  //Q4
+  int findingRemainder = 27 % 5;
+  print('Answer#04\nFinding Remainder: $findingRemainder');
+  
+  //Q5
+  bool checkEquality = 40 == 40;
+  print('Answer#05\nCheck Equality: $checkEquality');
+  
+}
